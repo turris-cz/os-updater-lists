@@ -1,9 +1,35 @@
 # Turris Omnia NG specific drivers
-qca-nss-drv-lite
 input-gpio-keys
 input-evdev
+
+# QCA8084 quad PHY
+qca-mdio
+sfp
+qca-nss-phy
 qca8084
-qca8xxx-phc
+qca8k-cc
+qcom-lnx-phy
+qca-ssdk
+
+# NSS/PPE offloads
+qca-nss-dp
+qca-nss-ppe
+qca-nss-ppe-vp
+qca-nss-ppe-ds
+qca-nss-ppe-rule
+qca-nss-sfe
+qca-nss-ecm
+qca-nss-netfn-tcpst
+qca-nss-flowmgr
+qca-nss-debug
+nat46
+
+# Wi-Fi drivers
 ath11k
 ath12k
+qca-debug-uio
+qca-nss-wifi-plugins
+qca-wifi-nss-plugins
+
+# USB drivers
 usb-dwc3-qcom

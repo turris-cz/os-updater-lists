@@ -17,6 +17,8 @@ qca-nss-ppe
 qca-nss-ppe-vp
 qca-nss-ppe-ds
 qca-nss-ppe-rule
+qca-nss-eip
+qca-nss-eip-crypto
 qca-nss-sfe
 qca-nss-ecm
 qca-nss-netfn-tcpst

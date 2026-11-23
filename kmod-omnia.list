@@ -2,6 +2,8 @@
 ath9k
 ath10k
 mt7915e
+mt7915-firmware
+mt7916-firmware
 
 # Turris Omnia specific drivers
 usb-serial-qualcomm

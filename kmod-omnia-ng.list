@@ -17,6 +17,10 @@ qca-nss-ppe
 qca-nss-ppe-vp
 qca-nss-ppe-ds
 qca-nss-ppe-rule
+qca-nss-ppe-ath-clients
+qca-nss-ppe-bridge-mgr
+qca-nss-ppe-vlan-mgr
+qca-nss-ppe-pppoe-mgr
 qca-nss-eip
 qca-nss-eip-crypto
 qca-nss-sfe
